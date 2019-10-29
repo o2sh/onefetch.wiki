@@ -1,0 +1,13 @@
+Welcome to the onefetch wiki!
+- **[Home](https://github.com/o2sh/onefetch/wiki)**
+- **General**
+    - [Dependencies](https://github.com/o2sh/onefetch/wiki/dependencies)
+    - [Installation](https://github.com/o2sh/onefetch/wiki/installation)
+    - [Getting Started](https://github.com/o2sh/onefetch/wiki/getting-started)
+    - [Language Support](https://github.com/o2sh/onefetch/wiki/language-Support)
+- **Options**
+    - [Customizing](https://github.com/dylanaraps/neofetch/wiki/customizing-Info)
+- **Images**
+    - [Image Backends](https://github.com/dylanaraps/neofetch/wiki/image-Backends)
+- **Ascii**
+    - [Ascii file format](https://github.com/dylanaraps/neofetch/wiki/ascii-art)
