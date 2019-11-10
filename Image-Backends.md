@@ -8,6 +8,8 @@ If you decide to go manual, and want to force the use of a specific image backen
 
 The Sixel protocol is handled by multiple terminal emulators such as [`xterm`](https://invisible-island.net/xterm/) (enabled via flag `-ti 340`) and [`mlterm`](https://wiki.ubuntu.com/Mlterm) which are are actively maintained.
 
+![mlterm](https://i.imgur.com/zeCc6v6.png)
+
 ### Kitty
 
 The kitty terminal graphics protocol used on the terminal of the same name allows the program running in the terminal, to render graphics to the screen of the terminal emulator.
