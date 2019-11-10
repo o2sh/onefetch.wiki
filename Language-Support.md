@@ -1,5 +1,5 @@
 This wiki page lists all the languages that Onefetch currently supports.
-If your language of choice isn't listed, you can open an issue and support will be added.
+If your language of choice isn't listed here, you can open an issue or contribute via PR.
 
 ```
 $ onefetch -l
