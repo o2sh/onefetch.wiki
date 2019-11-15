@@ -17,7 +17,7 @@ Or get the binary from [here](https://github.com/o2sh/onefetch/releases) and add
  - Install onefetch with Homebrew
     - `brew update` then `brew install onefetch`
 
-## Arch (AUR)
+### Arch (AUR)
 
 ```sh
 > git clone https://aur.archlinux.org/onefetch.git
