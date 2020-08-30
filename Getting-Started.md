@@ -4,7 +4,7 @@ Onefectch is installed, what then?
 ### Usage
 
 ```sh
-> onefetch -d /path/of/your/repo
+> onefetch /path/of/your/repo
  ```
  Or
  
