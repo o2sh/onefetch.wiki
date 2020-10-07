@@ -28,7 +28,7 @@ Or get the binary from [here](https://github.com/o2sh/onefetch/releases) and add
 
 # OS/Distro Packages
 
-## MacOs (HomeBrew)
+## MacOS & Linux (HomeBrew)
 
  - Install onefetch with Homebrew
     - `brew update` then `brew install onefetch`
