@@ -1,7 +1,8 @@
 This wiki page will guide you through getting onefetch working on your system.
 
-The first and most universal way of installing onefetch is by downloading/cloning the latest release and running the Makefile.
+[![Packaging status](https://repology.org/badge/vertical-allrepos/onefetch.svg)](https://repology.org/project/onefetch/versions)
 
+The first and most universal way of installing onefetch is by downloading/cloning the latest release and running the Makefile.
 
 # Table of Contents
 
