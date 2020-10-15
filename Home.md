@@ -8,7 +8,7 @@ Welcome to the onefetch wiki
 - **Options**
     - [Customizing](https://github.com/o2sh/onefetch/wiki/customizing-Info)
 - **Images**
-    - [Image Backends](https://github.com/o2sh/onefetch/wiki/image-Backends)
+    - [Images in the terminal](https://github.com/o2sh/onefetch/wiki/image-Backends)
 - **Ascii**
     - [Ascii file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
     - [Ascii Art From Image File Using Python Image Library](https://github.com/o2sh/onefetch/wiki/ASCII-Art-From-Image-Using-Python-Image-Library)
