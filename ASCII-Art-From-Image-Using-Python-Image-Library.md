@@ -12,7 +12,7 @@ This page describes one method for converting an image file to ASCII art using t
 ```bash
 pip install Pillow
 wget -O swift.png https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Swift_logo.svg/267px-Swift_logo.svg.png
-tools/ASCII_art_from_image.py > swift.ascii
+tools/image_to_ascii.py > swift.ascii
 # remove trailing whitespace
 gsed -i 's/ *$//g' swift.ascii
 # add a color vector to each line 
@@ -20,7 +20,7 @@ gsed -i 's/^/{0}/' swift.ascii
 
 # TESTING
 cp swift.ascii resources/swift.ascii
-cargo test -- --ignored
+cargo test
 make
 target/release/onefetch --ascii-language swift
 ```
