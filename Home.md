@@ -11,4 +11,4 @@ Welcome to the onefetch wiki
     - [Images in the terminal](https://github.com/o2sh/onefetch/wiki/Images-in-the-terminal)
 - **Ascii**
     - [Ascii file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
-    - [Ascii Art From Image File Using Python Image Library](https://github.com/o2sh/onefetch/wiki/ASCII-Art-From-Image-Using-Python-Image-Library)
+    - [Convert image to ASCII art](https://github.com/o2sh/onefetch/wiki/convert-image-to-ascii-art)
