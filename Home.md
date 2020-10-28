@@ -1,4 +1,4 @@
-Welcome to the onefetch wiki
+Welcome to the Onefetch wiki
 - **[Home](https://github.com/o2sh/onefetch/wiki)**
 - **General**
     - [Dependencies](https://github.com/o2sh/onefetch/wiki/dependencies)
@@ -6,7 +6,7 @@ Welcome to the onefetch wiki
     - [Getting Started](https://github.com/o2sh/onefetch/wiki/getting-started)
     - [Language Support](https://github.com/o2sh/onefetch/wiki/language-Support)
 - **Options**
-    - [Customizing](https://github.com/o2sh/onefetch/wiki/customizing-Info)
+    - [Command-line flags](https://github.com/o2sh/onefetch/wiki/command-line-flags)
 - **Images**
     - [Images in the terminal](https://github.com/o2sh/onefetch/wiki/Images-in-the-terminal)
 - **Ascii**
