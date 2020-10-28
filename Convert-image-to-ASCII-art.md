@@ -22,5 +22,5 @@ gsed -i 's/^/{0}/' javascript.ascii
 cp javascript.ascii resources/javascript.ascii
 cargo test
 make
-target/release/onefetch --ascii-language swift
+target/release/onefetch --ascii-language javascript
 ```
