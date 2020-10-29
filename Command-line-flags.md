@@ -1,4 +1,6 @@
 ```man
+$ man onefetch
+
 NAME
        onefetch - manual page for onefetch 2.5.0
 
