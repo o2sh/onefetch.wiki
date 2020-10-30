@@ -7,7 +7,7 @@ The first and most universal way of installing onefetch is by downloading/clonin
 # Table of Contents
 
 * [Universal Install](#universal-install)
-    * [Latest](#latest)
+    * [Cargo](#cargo)
 * [OS/Distro Packages](#osdistro-packages)
     * [Snap](#snap)
     * [macOS (Homebrew)](#macos-homebrew)
@@ -18,15 +18,26 @@ The first and most universal way of installing onefetch is by downloading/clonin
 
 # Universal
 
-## Latest
+If your architecture is supported by the pre-built binaries found on the [releases page](https://github.com/o2sh/onefetch/releases):
+Download the corresponding file and add it to your $PATH.
 
-Clone the repository and install to
-- `/usr/local/bin` with `make install`.
-- `~/.cargo/bin` with `cargo install --path .`
+## Cargo
 
-*Note that `rustc` >= 1.44 is required to compile onefetch.*
+First, install [Rust](https://www.rust-lang.org/tools/install) (using the recommended `rustup` installation method) and then
 
-Or get the binary from [here](https://github.com/o2sh/onefetch/releases) and add it to your $PATH.
+```bash
+cargo install onefetch
+```
+
+This method will build the binary from source.
+
+To update, run
+
+```bash
+cargo install onefetch --force
+```
+
+Or 
 
 # OS/Distro Packages
 
