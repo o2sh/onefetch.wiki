@@ -1,12 +1,4 @@
 ```man
-$ man onefetch
-
-NAME
-       onefetch - manual page for onefetch 2.5.0
-
-DESCRIPTION
-       onefetch 2.5.0 Git repository summary on your terminal
-
    USAGE:
               onefetch [OPTIONS] [--] [input]
 
