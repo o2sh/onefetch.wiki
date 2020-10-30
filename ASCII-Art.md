@@ -19,9 +19,9 @@ This is the format onefetch uses for it's ASCII art files.
 {0} .:::::{1}sMMMMMMs{0}:::::::::::{1}mMMMMMMd{2}////-
 {0}  -:::{1}sMMMMMMy{0}::::::::::::{1}/NMMMMMMh{2}//-
 {0}   .:{1}+MMMMMMd{0}::::::::::::::{1}oMMMMMMMo{2}-
-{0}    {1}`yMMMMMN/{0}:::::::::::::::{1}hMMMMMh.
-{0}      {1}-yMMMo{0}::::::::::::::::{1}/MMMy-
-{0}        {1}`/s{0}::::::::::::::::::{1}o/`
+{1}    `yMMMMMN/{0}:::::::::::::::{1}hMMMMMh.
+{1}      -yMMMo{0}::::::::::::::::{1}/MMMy-
+{1}        `/s{0}::::::::::::::::::{1}o/`
 {0}            ``.---::::---..`
 ```
 
