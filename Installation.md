@@ -9,7 +9,7 @@ The first and most universal way of installing onefetch is by downloading/clonin
 * [Universal Install](#universal-install)
     * [Latest](#latest)
 * [OS/Distro Packages](#osdistro-packages)
-    * [Snap] (#snap)
+    * [Snap](#snap)
     * [macOS (Homebrew)](#macos-homebrew)
     * [Arch](#arch-aur)
     * [NixOS](#nixos)
