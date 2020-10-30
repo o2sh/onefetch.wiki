@@ -2,7 +2,7 @@ This is the format neofetch uses for it's ascii art files and the format you sho
 
 #### Here's an example:
 
-```sh
+```
 # resources/racket.ascii
 {0}            {2}.:--::////::--.`
 {0}        {1}`/yNMMNho{2}////////////:.
