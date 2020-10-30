@@ -1,13 +1,12 @@
 - **[Home](https://github.com/o2sh/onefetch/wiki)**
 - **General**
-    - [Dependencies](https://github.com/o2sh/onefetch/wiki/dependencies)
     - [Installation](https://github.com/o2sh/onefetch/wiki/installation)
     - [Getting Started](https://github.com/o2sh/onefetch/wiki/getting-started)
     - [Language Support](https://github.com/o2sh/onefetch/wiki/language-Support)
 - **Options**
-    - [Customizing](https://github.com/o2sh/onefetch/wiki/customizing-Info)
+    - [Command-line options](https://github.com/o2sh/onefetch/wiki/command-line-options)
 - **Images**
     - [Image Backends](https://github.com/o2sh/onefetch/wiki/image-Backends)
-- **Ascii**
-    - [Ascii file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
-    - [Ascii Art From Image File](https://github.com/o2sh/onefetch/wiki/ASCII-Art-From-Image-Using-Python-Image-Library)
+- **ASCII**
+    - [ASCII file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
+    - [Image to ASCII](https://github.com/o2sh/onefetch/wiki/ASCII-Art-From-Image-Using-Python-Image-Library)
