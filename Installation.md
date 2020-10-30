@@ -37,8 +37,6 @@ To update, run
 cargo install onefetch --force
 ```
 
-Or 
-
 # OS/Distro Packages
 
 ## Snap
