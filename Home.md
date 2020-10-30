@@ -10,4 +10,4 @@ Welcome to the Onefetch wiki
     - [Images in the terminal](https://github.com/o2sh/onefetch/wiki/Images-in-the-terminal)
 - **Ascii**
     - [Ascii file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
-    - [Convert image to ASCII art](https://github.com/o2sh/onefetch/wiki/convert-image-to-ascii-art)
+    - [Image to Ascii](https://github.com/o2sh/onefetch/wiki/image-to-ascii)
