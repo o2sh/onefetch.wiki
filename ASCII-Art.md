@@ -1,4 +1,4 @@
-This is the format neofetch uses for it's ascii art files and the format you should follow when adding ascii art to onefetch.
+This is the format onefetch uses for it's ascii art files.
 
 #### Here's an example:
 
