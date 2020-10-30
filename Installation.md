@@ -19,7 +19,7 @@ The first and most universal way of installing onefetch is by downloading/clonin
 # Universal
 
 If your architecture is supported by the pre-built binaries found on the [releases page](https://github.com/o2sh/onefetch/releases):
-Download the corresponding file and add it to your $PATH.
+download the corresponding file and add it to your $PATH.
 
 ## Cargo
 
