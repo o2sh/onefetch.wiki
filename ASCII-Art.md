@@ -3,9 +3,9 @@ This is the format onefetch uses for it's ASCII art files.
 #### Here's an example:
 
 ```
-{0}            {2}.:--::////::--.`
-{0}        {1}`/yNMMNho{2}////////////:.
-{0}      {1}`+NMMMMMMMMmy{2}/////////////:`
+{2}            .:--::////::--.`
+{1}        `/yNMMNho{2}////////////:.
+{1}      `+NMMMMMMMMmy{2}/////////////:`
 {0}    `-:::{1}ohNMMMMMMMNy{2}/////////////:`
 {0}   .::::::::{1}odMMMMMMMNy{2}/////////////-
 {0}  -:::::::::::{1}/hMMMMMMMmo{2}////////////-
