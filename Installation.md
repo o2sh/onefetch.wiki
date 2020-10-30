@@ -9,6 +9,7 @@ The first and most universal way of installing onefetch is by downloading/clonin
 * [Universal Install](#universal-install)
     * [Latest](#latest)
 * [OS/Distro Packages](#osdistro-packages)
+    * [Snap] (#snap)
     * [macOS (Homebrew)](#macos-homebrew)
     * [Arch](#arch-aur)
     * [NixOS](#nixos)
@@ -29,10 +30,34 @@ Or get the binary from [here](https://github.com/o2sh/onefetch/releases) and add
 
 # OS/Distro Packages
 
-## MacOS & Linux (HomeBrew)
+## Snap
 
- - Install onefetch with Homebrew
-    - `brew update` then `brew install onefetch`
+For a system with Snap installed, run
+
+```bash
+snap install onefetch
+```
+
+The stable version will be installed for you automatically.
+
+If you want to install the nightly build, run
+
+```bash
+snap install onefetch --edge
+```
+
+## MacOS & Linux (HomeBrew)
+For both macOS and Linux
+
+```bash
+brew install onefetch
+```
+
+To update, run
+
+```bash
+brew upgrade onefetch
+```
 
 ## Arch (AUR)
 
@@ -42,17 +67,21 @@ Or get the binary from [here](https://github.com/o2sh/onefetch/releases) and add
 > makepkg -si
 ```
 
+If you're using an AUR helper you can install directly from that, for example (in the case of [yay](https://github.com/Jguer/yay)), run
+
+`yay -S onefetch`
+
 ## NixOS
 
 Install it from the official repositories
 
-- `sudo nix-env -i onefetch`
+- `nix-env -i onefetch`
 
 ## openSUSE Leap or Tumbleweed
 
 Install it from the official repositories.
 
-- `sudo zypper install onefetch`
+- `zypper install onefetch`
 
 ## NetBSD
 
