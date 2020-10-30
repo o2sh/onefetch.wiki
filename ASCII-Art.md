@@ -28,5 +28,5 @@ This is the format neofetch uses for it's ascii art files and the format you sho
 #### Features:
 
 - You can use `{0}` to `{X}`to color the ascii, with X > 0.
-- You can pass the flag `-c, --colors 2 5 ...` to set your own colors.
+- You can pass the flag `-c, --ascii-colors 2 5 ...` to set your own colors.
     - Look at the visual marker to know the color order.
