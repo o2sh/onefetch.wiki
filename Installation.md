@@ -5,9 +5,9 @@ This wiki page will guide you through getting onefetch working on your system.
 # Table of Contents
 
 * [Universal Install](#universal-install)
-    * [Build from source](#build-from-source)
     * [Cargo](#cargo)
     * [Snap](#snap)
+    * [Build from source](#build-from-source)
 * [OS/Distro Packages](#osdistro-packages)
     * [Windows](#windows-scoop)
     * [macOS](#macos-homebrew)
@@ -19,12 +19,11 @@ This wiki page will guide you through getting onefetch working on your system.
 
 # Universal
 
-If your architecture is supported by the pre-built binaries found on the [releases page](https://github.com/o2sh/onefetch/releases):
-download the corresponding file and add it to your `$PATH`.
+If your architecture is supported by the pre-built binaries, you can download from them from the [releases page](https://github.com/o2sh/onefetch/releases)
 
 ## Cargo
 
-First, install [Rust](https://www.rust-lang.org/tools/install) (using the recommended `rustup` installation method) and then
+First, install `rustup` to get the `rust` compiler installed on your system (using the recommended `curl https://sh.rustup.rs -sSf | sh -s` installation method) and then
 
 ```bash
 cargo install onefetch
@@ -52,6 +51,16 @@ If you want to install the nightly build, run
 
 ```bash
 snap install onefetch --edge
+```
+
+## Build from source
+
+```bash
+git clone https://github.com/o2sh/onefetch
+cd onefetch
+cargo build --release
+cargo run --release -- start
+
 ```
 
 # OS/Distro Packages
