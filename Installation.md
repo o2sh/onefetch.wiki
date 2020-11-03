@@ -2,8 +2,6 @@ This wiki page will guide you through getting onefetch working on your system.
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/onefetch.svg)](https://repology.org/project/onefetch/versions)
 
-The first and most universal way of installing onefetch is by downloading/cloning the latest release and running the Makefile with `make install`.
-
 # Table of Contents
 
 * [Universal Install](#universal-install)
@@ -58,6 +56,15 @@ snap install onefetch --edge
 
 # OS/Distro Packages
 
+## Windows (Scoop)
+
+Onefetch is available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so:
+
+```bash
+scoop bucket add extras
+scoop install onefetch
+```
+
 ## MacOS & Linux (HomeBrew)
 For both macOS and Linux
 
@@ -106,4 +113,3 @@ Install it from the official repositories.
 Install it from the official repositories
 
 - `sudo xbps-install -S neofetch`
-
