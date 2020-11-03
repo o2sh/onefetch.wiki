@@ -1,4 +1,4 @@
-Onefetch supports displaying images using [`kitty`](https://sw.kovidgoyal.net/kitty/graphics-protocol.html) and [`Sixel`](https://en.wikipedia.org/wiki/Sixel).
+Onefetch supports displaying images using [`kitty`](https://sw.kovidgoyal.net/kitty/graphics-protocol.html), [`Sixel`](https://en.wikipedia.org/wiki/Sixel) and [iTerm](https://www.iterm2.com/documentation-images.html).
 
 When running `onefetch --image ./My-picture.jpg`, the program looks for the first `Image Backend` supported by the terminal and use it to display the requested image instead of the Ascii logo.
 
@@ -6,7 +6,7 @@ If you decide to go manual, and want to force the use of a specific image backen
 
 ### Sixel
 
-The Sixel protocol is handled by multiple terminal emulators such as [`xterm`](https://invisible-island.net/xterm/) (enabled via flag `-ti 340`) and [`mlterm`](https://wiki.ubuntu.com/Mlterm) which are are actively maintained.
+The Sixel protocol is handled by multiple terminal emulators such as [`xterm`](https://invisible-island.net/xterm/) (enabled via flag `-ti 340`), [`mlterm`](https://wiki.ubuntu.com/Mlterm) and [WezTerm](https://github.com/wez/wezterm) which are actively maintained.
 
 ![mlterm](https://i.imgur.com/zeCc6v6.png)
 
@@ -15,3 +15,9 @@ The Sixel protocol is handled by multiple terminal emulators such as [`xterm`](h
 The kitty terminal graphics protocol used on the terminal of the same name allows the program running in the terminal, to render graphics to the screen of the terminal emulator.
 
 ![](https://i.imgur.com/YRSDxHJ.png)
+
+### Iterm
+
+The iTerm inline image protocol supported by iTerm2 (also WezTerm) allows to display images within the terminal.
+
+![](https://user-images.githubusercontent.com/107537/97804886-eefa0680-1c95-11eb-9bb3-b1c85a1c2e78.png)
