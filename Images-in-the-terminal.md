@@ -16,7 +16,7 @@ The kitty terminal graphics protocol used on the terminal of the same name allow
 
 ![](https://i.imgur.com/YRSDxHJ.png)
 
-### Iterm
+### ITerm
 
 The iTerm inline image protocol supported by iTerm2 (also WezTerm) allows to display images within the terminal.
 
