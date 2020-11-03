@@ -7,14 +7,17 @@ The first and most universal way of installing onefetch is by downloading/clonin
 # Table of Contents
 
 * [Universal Install](#universal-install)
+    * [Build from source](#build-from-source)
     * [Cargo](#cargo)
-* [OS/Distro Packages](#osdistro-packages)
     * [Snap](#snap)
-    * [macOS (Homebrew)](#macos-homebrew)
+* [OS/Distro Packages](#osdistro-packages)
+    * [Windows](#windows)
+    * [macOS](#macos-homebrew)
     * [Arch](#arch-aur)
     * [NixOS](#nixos)
     * [NetBSD](#netbsd)
     * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
+    * [Void Linux](#void-linux)
 
 # Universal
 
@@ -37,8 +40,6 @@ To update, run
 cargo install onefetch --force
 ```
 
-# OS/Distro Packages
-
 ## Snap
 
 For a system with Snap installed, run
@@ -54,6 +55,8 @@ If you want to install the nightly build, run
 ```bash
 snap install onefetch --edge
 ```
+
+# OS/Distro Packages
 
 ## MacOS & Linux (HomeBrew)
 For both macOS and Linux
@@ -86,15 +89,21 @@ Install it from the official repositories
 
 - `nix-env -i onefetch`
 
+## NetBSD
+
+Install it from the official repositories.
+
+- `pkg_add onefetch`
+
 ## openSUSE Leap or Tumbleweed
 
 Install it from the official repositories.
 
 - `zypper install onefetch`
 
-## NetBSD
+## Void Linux
 
-Install it from the official repositories.
+Install it from the official repositories
 
-- `pkg_add onefetch`
+- `sudo xbps-install -S neofetch`
 
