@@ -9,7 +9,7 @@ This wiki page will guide you through getting onefetch working on your system.
     * [Cargo](#cargo)
     * [Snap](#snap)
 * [OS/Distro Packages](#osdistro-packages)
-    * [Windows](#windows)
+    * [Windows](#windows-scoop)
     * [macOS](#macos-homebrew)
     * [Arch](#arch-aur)
     * [NixOS](#nixos)
