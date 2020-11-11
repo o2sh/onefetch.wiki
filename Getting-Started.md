@@ -1,4 +1,4 @@
-Onefectch is installed, what then?
+Onefectch is installed, then what?
 
 ### Dependencies
 
