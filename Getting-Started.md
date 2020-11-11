@@ -1,5 +1,8 @@
 Onefectch is installed, what then?
 
+### Dependencies
+
+Make sure that you have [Git](https://git-scm.com/) is installed; onefetch invokes git commands to examine the contents of your repository, so it is required that the git command be in your PATH when you run git-sizer.
 
 ### Usage
 
