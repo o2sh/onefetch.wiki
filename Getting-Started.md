@@ -1,4 +1,4 @@
-Onefectch is installed, then what?
+Onefetch is installed, then what?
 
 ### Dependencies
 
