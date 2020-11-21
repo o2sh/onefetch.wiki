@@ -11,7 +11,7 @@ This page describes one method for converting an image file to ASCII art based o
 
 ```bash
 pip install Pillow
-wget -O swift.png https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1024px-Unofficial_JavaScript_logo_2.svg.png
+wget -O javascript.png https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1024px-Unofficial_JavaScript_logo_2.svg.png
 ./image_to_ascii.py -f javascript.png -r 20 38 > javascript.ascii
 # remove trailing whitespace
 gsed -i 's/ *$//g' javascript.ascii
