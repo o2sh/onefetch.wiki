@@ -55,7 +55,7 @@ snap install onefetch --edge
 
 ## Build from source
 
-```bash
+```sh
 git clone https://github.com/o2sh/onefetch
 cd onefetch
 cargo build --release
