@@ -35,6 +35,10 @@
 
               Prints out supported languages.
 
+       -p, --package-managers
+
+              Prints out supported package managers.
+
        -i, --image <IMAGE>
 
               Path to the IMAGE file.
