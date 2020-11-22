@@ -16,6 +16,7 @@ This wiki page will guide you through getting onefetch working on your system.
     * [NetBSD](#netbsd)
     * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
     * [Void Linux](#void-linux)
+    * [FreeBSD](#freebsd)
 
 # Universal
 
@@ -121,4 +122,10 @@ Install it from the official repositories.
 
 Install it from the official repositories
 
-- `sudo xbps-install -S neofetch`
+- `sudo xbps-install -S onefetch`
+
+## FreeBSD
+
+Install it from the official repositories
+
+- `pkg install onefetch`
