@@ -6,7 +6,7 @@
 - **Options**
     - [Command-line options](https://github.com/o2sh/onefetch/wiki/command-line-options)
 - **Images**
-    - [Image Backends](https://github.com/o2sh/onefetch/wiki/image-Backends)
+    - [Image in the terminal](https://github.com/o2sh/onefetch/wiki/images-in-the-terminal)
 - **ASCII**
     - [ASCII file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
     - [Image to ASCII](https://github.com/o2sh/onefetch/wiki/ASCII-Art-From-Image-Using-Python-Image-Library)
