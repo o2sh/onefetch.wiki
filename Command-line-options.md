@@ -3,33 +3,9 @@
               onefetch [OPTIONS] [--] [input]
 
    OPTIONS:
-       -a, --ascii-language <LANGUAGE>
+       -j, --json
 
-              Which LANGUAGE's ascii art to print.
-
-       -d, --disable-fields <FIELD>...
-
-              Allows you to disable FIELD(s) from appearing in the output.
-
-       --ascii-input <STRING>
-
-              Takes a non-empty STRING as input to replace the ASCII logo. It is possible to pass a generated STRING by command substitution. For example:
-
-              '--ascii-input "$(fortune | cowsay -W 25)"'
-
-       -c, --ascii-colors <X>...
-
-              Colors (X X X...) to print the ascii art.
-
-       -t, --text-colors <X>...
-
-              Changes the text colors (X X X...). Goes in order of title, ~, underline, subtitle, colon, and info. For example:
-
-              '--text-color 9 10 11 12 13 14'
-
-       --no-bold
-
-              Turns off bold formatting.
+              Outputs Onefetch in JSON format.
 
        -l, --languages
 
@@ -38,6 +14,10 @@
        -p, --package-managers
 
               Prints out supported package managers.
+
+       --show-logo <WHEN>
+
+              Specify when to show the logo (auto, never, *always*).  If set to auto: the logo will be hidden if the terminal's width < 95.
 
        -i, --image <IMAGE>
 
@@ -51,13 +31,41 @@
 
               VALUE of color resolution to use with SIXEL backend.
 
-       --no-merge-commits
+       -a, --ascii-language <LANGUAGE>
 
-              Ignores merge commits.
+              Which LANGUAGE's ascii art to print.
+
+       --ascii-input <STRING>
+
+              Takes a non-empty STRING as input to replace the ASCII logo. It is possible to pass a generated STRING by command substitution.  For example:
+
+              '--ascii-input "$(fortune | cowsay -W 25)"'
+
+       -c, --ascii-colors <X>...
+
+              Colors (X X X...) to print the ascii art.
+
+       -t, --text-colors <X>...
+
+              Changes the text colors (X X X...). Goes in order of title, ~, underline, subtitle, colon, and info.  For example:
+
+              '--text-colors 9 10 11 12 13 14'
+
+       --no-bold
+
+              Turns off bold formatting.
 
        --no-color-palette
 
               Hides the color palette.
+
+       --no-merge-commits
+
+              Ignores merge commits.
+
+       -d, --disable-fields <FIELD>...
+
+              Allows you to disable FIELD(s) from appearing in the output.
 
        -A, --authors-number <NUM>
 
@@ -66,10 +74,6 @@
        -e, --exclude <EXCLUDE>...
 
               Ignore all files & directories matching EXCLUDE.
-
-       --off
-
-              Only shows the info lines.
 
        -h, --help
 
@@ -83,5 +87,4 @@
               <input>
 
               Run as if onefetch was started in <input> instead of the current working directory.
-
 ```
