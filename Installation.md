@@ -10,7 +10,7 @@ This wiki page will guide you through getting onefetch working on your system.
     * [Build from source](#build-from-source)
 * [OS/Distro Packages](#osdistro-packages)
     * [Windows](#windows-scoop)
-    * [macOS](#macos-homebrew)
+    * [macOS](#macos--linux-homebrew)
     * [Arch](#arch-aur)
     * [NixOS](#nixos)
     * [NetBSD](#netbsd)
