@@ -9,4 +9,4 @@
     - [Image in the terminal](https://github.com/o2sh/onefetch/wiki/images-in-the-terminal)
 - **ASCII**
     - [ASCII file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
-    - [Image to ASCII](https://github.com/o2sh/onefetch/wiki/ASCII-Art-From-Image-Using-Python-Image-Library)
+    - [Image to ASCII](https://github.com/o2sh/onefetch/wiki/image-to-ascii)
