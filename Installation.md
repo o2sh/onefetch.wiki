@@ -9,9 +9,10 @@ This wiki page will guide you through getting onefetch working on your system.
     * [Snap](#snap)
     * [Build from source](#build-from-source)
 * [OS/Distro Packages](#osdistro-packages)
-    * [Windows](#windows-scoop)
     * [macOS](#macos--linux-homebrew)
+    * [Ubuntu](#ubuntu-ppa)
     * [Arch](#arch-aur)
+    * [Windows](#windows-scoop)
     * [NixOS](#nixos)
     * [NetBSD](#netbsd)
     * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
@@ -66,15 +67,6 @@ cargo run --release -- start
 
 # OS/Distro Packages
 
-## Windows (Scoop)
-
-Onefetch is available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so:
-
-```bash
-scoop bucket add extras
-scoop install onefetch
-```
-
 ## MacOS & Linux (HomeBrew)
 For both macOS and Linux
 
@@ -88,6 +80,15 @@ To update, run
 brew upgrade onefetch
 ```
 
+## Ubuntu (ppa)
+
+for 18.01 and up:
+
+```bash
+sudo add-apt-repository ppa:o2sh/onefetch
+sudo apt-get update && sudo apt-get install onefetch
+```
+
 ## Arch (AUR)
 
 ```sh
@@ -99,6 +100,15 @@ brew upgrade onefetch
 If you're using an AUR helper you can install directly from that, for example (in the case of [yay](https://github.com/Jguer/yay)), run
 
 `yay -S onefetch`
+
+## Windows (Scoop)
+
+Onefetch is available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so:
+
+```bash
+scoop bucket add extras
+scoop install onefetch
+```
 
 ## NixOS
 
