@@ -82,7 +82,7 @@ brew upgrade onefetch
 
 ## Ubuntu (ppa)
 
-For version 18.04 and up:
+For versions 18.04 and up:
 
 ```bash
 sudo add-apt-repository ppa:o2sh/onefetch
