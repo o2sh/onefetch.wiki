@@ -86,7 +86,8 @@ For versions 18.04 and up:
 
 ```bash
 sudo add-apt-repository ppa:o2sh/onefetch
-sudo apt-get update && sudo apt-get install onefetch
+sudo apt-get update
+sudo apt-get install onefetch
 ```
 
 ## Arch (AUR)
