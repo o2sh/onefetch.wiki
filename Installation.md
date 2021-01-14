@@ -9,15 +9,16 @@ This wiki page will guide you through getting onefetch working on your system.
     * [Snap](#snap)
     * [Build from source](#build-from-source)
 * [OS/Distro Packages](#osdistro-packages)
-    * [macOS](#macos--linux-homebrew)
-    * [Ubuntu](#ubuntu-ppa)
-    * [Arch](#arch-aur)
-    * [Windows](#windows-scoop)
-    * [NixOS](#nixos)
-    * [NetBSD](#netbsd)
-    * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
-    * [Void Linux](#void-linux)
+    * [Alpine Linux](#alpine-linux)
+    * [Arch](#arch)
     * [FreeBSD](#freebsd)
+    * [macOS](#macos--linux-homebrew)
+    * [NetBSD](#netbsd)
+    * [NixOS](#nixos)
+    * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
+    * [Ubuntu](#ubuntu-ppa)
+    * [Void Linux](#void-linux)
+    * [Windows](#windows-scoop)
 
 # Universal
 
@@ -67,8 +68,31 @@ cargo run --release -- start
 
 # OS/Distro Packages
 
-## MacOS & Linux (HomeBrew)
-For both macOS and Linux
+## Alpine Linux
+
+1. Update repositories
+    - `apk update`
+2. Install the package
+    - `apk add onefetch`
+
+
+## Arch
+
+Onefetch is available in the official repos.
+
+- Install the package
+    - `pacman -S onefetch`
+
+## FreeBSD
+
+Install it from the official repositories
+
+- `pkg install onefetch`
+
+
+## MacOS (HomeBrew)
+
+Install `onefetch` with Homebrew
 
 ```bash
 brew install onefetch
@@ -80,6 +104,27 @@ To update, run
 brew upgrade onefetch
 ```
 
+## NetBSD
+
+Install it from the official repositories.
+
+- `pkg_add onefetch`
+
+
+## NixOS
+
+Install it from the official repositories
+
+- `nix-env -i onefetch`
+
+
+## openSUSE Leap or Tumbleweed
+
+Install it from the official repositories.
+
+- `zypper install onefetch`
+
+
 ## Ubuntu (ppa)
 
 For versions 18.04 and up:
@@ -90,17 +135,12 @@ sudo apt-get update
 sudo apt-get install onefetch
 ```
 
-## Arch (AUR)
+## Void Linux
 
-```sh
-> git clone https://aur.archlinux.org/onefetch.git
-> cd onefetch
-> makepkg -si
-```
+Install it from the official repositories
 
-If you're using an AUR helper you can install directly from that, for example (in the case of [yay](https://github.com/Jguer/yay)), run
+- `sudo xbps-install -S onefetch`
 
-`yay -S onefetch`
 
 ## Windows (Scoop)
 
@@ -110,33 +150,3 @@ Onefetch is available from the "Extras" bucket and once you have installed [Scoo
 scoop bucket add extras
 scoop install onefetch
 ```
-
-## NixOS
-
-Install it from the official repositories
-
-- `nix-env -i onefetch`
-
-## NetBSD
-
-Install it from the official repositories.
-
-- `pkg_add onefetch`
-
-## openSUSE Leap or Tumbleweed
-
-Install it from the official repositories.
-
-- `zypper install onefetch`
-
-## Void Linux
-
-Install it from the official repositories
-
-- `sudo xbps-install -S onefetch`
-
-## FreeBSD
-
-Install it from the official repositories
-
-- `pkg install onefetch`
