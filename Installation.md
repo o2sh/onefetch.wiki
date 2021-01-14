@@ -12,7 +12,7 @@ This wiki page will guide you through getting onefetch working on your system.
     * [Alpine Linux](#alpine-linux)
     * [Arch](#arch)
     * [FreeBSD](#freebsd)
-    * [macOS](#macos--linux-homebrew)
+    * [macOS](#macos-homebrew)
     * [NetBSD](#netbsd)
     * [NixOS](#nixos)
     * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
