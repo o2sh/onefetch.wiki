@@ -19,12 +19,14 @@ Dockerfile
 EmacsLisp
 Elixir
 Elm
+Emojicode
 Erlang
 Fish
 Forth
 Fortran
 F#
 Go
+GraphQL
 Groovy
 Haskell
 HolyC
@@ -50,6 +52,7 @@ Processing
 Prolog
 PureScript
 Python
+QML
 R
 Racket
 Raku
