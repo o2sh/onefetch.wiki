@@ -8,16 +8,16 @@ If you decide to go manual, and want to force the use of a specific image backen
 
 The Sixel protocol is handled by multiple terminal emulators such as [`xterm`](https://invisible-island.net/xterm/) (enabled via flag `-ti 340`), [`mlterm`](https://wiki.ubuntu.com/Mlterm) and [`WezTerm`](https://github.com/wez/wezterm) which are actively maintained.
 
-![mlterm](https://pbs.twimg.com/media/EpebircW8AAuMCy?format=png&name=700x700)
+![mlterm](https://pbs.twimg.com/media/EpebircW8AAuMCy?format=png&name=900x900)
 
 ### Kitty
 
 The kitty terminal graphics protocol used on the terminal of the same name allows the program running in the terminal, to render graphics to the screen of the terminal emulator.
 
-![](https://pbs.twimg.com/media/EoklGlrWMAEzIhE?format=png&name=700x700)
+![](https://pbs.twimg.com/media/EoklGlrWMAEzIhE?format=png&name=900x900)
 
 ### ITerm
 
 The iTerm inline image protocol supported by iTerm2 (also WezTerm) allows to display images within the terminal.
 
-![](https://pbs.twimg.com/media/EsmC5VLXAAIFz8I?format=png&name=700x700)
+![](https://pbs.twimg.com/media/EsmC5VLXAAIFz8I?format=png&name=900x900)
