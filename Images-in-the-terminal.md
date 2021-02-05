@@ -20,4 +20,4 @@ The kitty terminal graphics protocol used on the terminal of the same name allow
 
 The iTerm inline image protocol supported by iTerm2 (also WezTerm) allows to display images within the terminal.
 
-![](https://user-images.githubusercontent.com/107537/97804886-eefa0680-1c95-11eb-9bb3-b1c85a1c2e78.png)
+![](https://pbs.twimg.com/media/EsmC5VLXAAIFz8I?format=png&name=900x900)
