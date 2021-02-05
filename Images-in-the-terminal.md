@@ -14,7 +14,7 @@ The Sixel protocol is handled by multiple terminal emulators such as [`xterm`](h
 
 The kitty terminal graphics protocol used on the terminal of the same name allows the program running in the terminal, to render graphics to the screen of the terminal emulator.
 
-![](https://i.imgur.com/YRSDxHJ.png)
+![](https://pbs.twimg.com/media/EoklGlrWMAEzIhE?format=png&name=small)
 
 ### ITerm
 
