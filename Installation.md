@@ -14,6 +14,7 @@ This wiki page will guide you through getting onefetch working on your system.
     * [FreeBSD](#freebsd)
     * [Funtoo](#funtoo)
     * [macOS](#macos-homebrew)
+    * [macOS] (#macos-macports)
     * [NetBSD](#netbsd)
     * [NixOS](#nixos)
     * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
@@ -107,6 +108,21 @@ To update, run
 
 ```bash
 brew upgrade onefetch
+```
+
+## MacOS (MacPorts)
+
+Install `onefetch` with MacPorts
+
+```bash
+sudo port selfupdate
+sudo port install onefetch
+```
+
+To update run,
+
+```bash
+sudo port upgrade onefetch
 ```
 
 ## NetBSD
