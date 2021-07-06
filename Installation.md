@@ -53,12 +53,6 @@ snap install onefetch
 
 The stable version will be installed for you automatically.
 
-If you want to install the nightly build, run
-
-```bash
-snap install onefetch --edge
-```
-
 ## Build from source
 
 ```sh
