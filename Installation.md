@@ -14,7 +14,7 @@ This wiki page will guide you through getting onefetch working on your system.
     * [FreeBSD](#freebsd)
     * [Funtoo](#funtoo)
     * [macOS](#macos-homebrew)
-    * [macOS] (#macos-macports)
+    * [macOS](#macos-macports)
     * [NetBSD](#netbsd)
     * [NixOS](#nixos)
     * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
