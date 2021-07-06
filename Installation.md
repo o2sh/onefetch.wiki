@@ -151,8 +151,6 @@ Install it from the official repositories.
 
 ## Ubuntu (ppa)
 
-For versions 16.04 and up:
-
 ```bash
 sudo add-apt-repository ppa:o2sh/onefetch
 sudo apt-get update
