@@ -3,8 +3,9 @@ If your language of choice isn't listed here, you can open an issue or contribut
 
 ```
 $ onefetch -l
+Ada
 Assembly
-Bash
+BASH
 C
 Clojure
 CMake
@@ -16,19 +17,22 @@ CSS
 D
 Dart
 Dockerfile
-EmacsLisp
+Emacs Lisp
 Elixir
 Elm
 Emojicode
 Erlang
 Fish
 Forth
-Fortran
+FORTRAN Modern
 F#
+GDScript
 Go
 GraphQL
 Groovy
 Haskell
+Haxe
+HCL
 HolyC
 HTML
 Idris
@@ -36,7 +40,7 @@ Java
 JavaScript
 JSX
 Julia
-Jupyter-Notebooks
+Jupyter Notebooks
 Kotlin
 Lisp
 Lua
@@ -47,7 +51,8 @@ Objective-C
 OCaml
 Org
 Perl
-Php
+PHP
+PowerShell
 Processing
 Prolog
 PureScript
@@ -55,20 +60,22 @@ Python
 QML
 R
 Racket
-Raku
+Rakudo
 Ruby
 Rust
 Scala
+Scheme
 Shell
+Svelte
 Swift
-Tcl
-Tex
+TCL
+TeX
 TSX
 TypeScript
 Vala
-VimScript
+Vim script
 Vue
-Xaml
+XAML
 XML
 Zig
 Zsh
