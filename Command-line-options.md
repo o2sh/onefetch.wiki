@@ -1,98 +1,106 @@
 ```man
 USAGE:
-          onefetch [OPTIONS] [--] [input]
+      onefetch [OPTIONS] [--] [input]
 
 OPTIONS:
-   -o, --output <output>
+-o, --output <output>
 
-          Outputs Onefetch in a specific format (json, yaml).
+      Outputs Onefetch in a specific format (json, yaml).
 
-   -l, --languages
+-l, --languages
 
-          Prints out supported languages.
+      Prints out supported languages.
 
-   -p, --package-managers
+-p, --package-managers
 
-          Prints out supported package managers.
+      Prints out supported package managers.
 
-   --show-logo <WHEN>
+--show-logo <WHEN>
 
-          Specify when to show the logo (auto, never, *always*).  If set to auto: the logo will be hidden if the terminal's width < 95.
+      Specify when to show the logo (auto, never, *always*).  If set to auto: the logo will be hidden if the terminal's width < 95.
 
-   -i, --image <IMAGE>
+-i, --image <IMAGE>
 
-          Path to the IMAGE file.
+      Path to the IMAGE file.
 
-   --image-backend <BACKEND>
+--image-backend <BACKEND>
 
-          Which image BACKEND to use.
+      Which image BACKEND to use.
 
-   --color-resolution <VALUE>
+--color-resolution <VALUE>
 
-          VALUE of color resolution to use with SIXEL backend.
+      VALUE of color resolution to use with SIXEL backend.
 
-   -a, --ascii-language <LANGUAGE>
+-a, --ascii-language <LANGUAGE>
 
-          Which LANGUAGE's ascii art to print.
+      Which LANGUAGE's ascii art to print.
 
-   --ascii-input <STRING>
+--ascii-input <STRING>
 
-          Takes a non-empty STRING as input to replace the ASCII logo. It is possible to pass a generated STRING by command substitution.  For example:
+      Takes a non-empty STRING as input to replace the ASCII logo. It is possible to pass a generated STRING by command substitution.  For example:
 
-          '--ascii-input "$(fortune | cowsay -W 25)"'
+      '--ascii-input "$(fortune | cowsay -W 25)"'
 
-   --true-color <WHEN>
+--true-color <WHEN>
 
-          Specify when to use true color (*auto*, never, always).  If set to auto: true color will be enabled if supported by the terminal.
+      Specify when to use true color (*auto*, never, always).  If set to auto: true color will be enabled if supported by the terminal.
 
-   -c, --ascii-colors <X>...
+-c, --ascii-colors <X>...
 
-          Colors (X X X...) to print the ascii art.
+      Colors (X X X...) to print the ascii art.
 
-   -t, --text-colors <X>...
+-t, --text-colors <X>...
 
-          Changes the text colors (X X X...). Goes in order of title, ~, underline, subtitle, colon, and info.  For example:
+      Changes the text colors (X X X...). Goes in order of title, ~, underline, subtitle, colon, and info.  For example:
 
-          '--text-colors 9 10 11 12 13 14'
+      '--text-colors 9 10 11 12 13 14'
 
-   --no-bold
+--no-bold
 
-          Turns off bold formatting.
+      Turns off bold formatting.
 
-   --no-color-palette
+--no-palette
 
-          Hides the color palette.
+      Hides the color palette.
 
-   --no-merge-commits
+--no-merges
 
-          Ignores merge commits.
+      Ignores merge commits.
 
-   -z, --isotime
+--no-bots <REGEX>
 
-          Use ISO 8601 formatted timestamps.
+      Exclude [bot] commits. Use <REGEX> to override the default pattern.
 
-   -d, --disable-fields <FIELD>...
+-z, --isotime
 
-          Allows you to disable FIELD(s) from appearing in the output.
+      Use ISO 8601 formatted timestamps.
 
-   -A, --authors-number <NUM>
+-d, --disable-fields <FIELD>...
 
-          NUM of authors to be shown. [default: 3]
+      Allows you to disable FIELD(s) from appearing in the output.
 
-   -e, --exclude <EXCLUDE>...
+-A, --authors-number <NUM>
 
-          Ignore all files & directories matching EXCLUDE.
+      NUM of authors to be shown. [default: 3]
 
-   -h, --help
+-E, --show-email
 
-          Prints help information
+      show the email address of each author.
 
-   -V, --version
+-e, --exclude <EXCLUDE>...
 
-          Prints version information
+      Ignore all files & directories matching EXCLUDE.
+
+-h, --help
+
+      Prints help information
+
+-V, --version
+
+      Prints version information
 
 ARGS:
-          <input>
+      <input>
 
-          Run as if onefetch was started in <input> instead of the current working directory.
+      Run as if onefetch was started in <input> instead of the current working directory.
 ```
