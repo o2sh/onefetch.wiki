@@ -151,7 +151,7 @@ sudo apt-get update
 sudo apt-get install onefetch
 ```
 
-If your Ubuntu version isn't supported, use [snap](#snap)
+If your Ubuntu version isn't supported, use [snap](#snap).
 
 ## Void Linux
 
