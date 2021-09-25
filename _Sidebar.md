@@ -7,6 +7,6 @@
     - [Command-line options](https://github.com/o2sh/onefetch/wiki/command-line-options)
 - **Images**
     - [Image in the terminal](https://github.com/o2sh/onefetch/wiki/images-in-the-terminal)
-- **ASCII**
-    - [ASCII file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
-    - [Image to ASCII](https://github.com/o2sh/onefetch/wiki/image-to-ascii)
+- **Ascii**
+    - [Ascii file format](https://github.com/o2sh/onefetch/wiki/ascii-art)
+    - [Image to Ascii](https://github.com/o2sh/onefetch/wiki/image-to-ascii)
