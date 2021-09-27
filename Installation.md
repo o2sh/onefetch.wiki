@@ -168,3 +168,9 @@ Onefetch is available from the "Extras" bucket and once you have installed [Scoo
 scoop bucket add extras
 scoop install onefetch
 ```
+
+You can also install it using [Chocolatey](https://chocolatey.org/install)
+
+```powershell
+choco install onefetch
+```
