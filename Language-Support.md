@@ -24,7 +24,8 @@ Emojicode
 Erlang
 Fish
 Forth
-FORTRAN Modern
+Fortran Modern
+FORTRAN Legacy
 F#
 GDScript
 Go
