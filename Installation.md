@@ -151,13 +151,6 @@ sudo apt-get update
 sudo apt-get install onefetch
 ```
 
-If you run into problems with updating package list, you might need to add public GPG key that has been used to sign the release.
-```
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 956960ACA210E348
-```
-After that, rerun `update` and `install` steps.
-
-
 If your Ubuntu version isn't supported, use [snap](#snap).
 
 ## Void Linux
