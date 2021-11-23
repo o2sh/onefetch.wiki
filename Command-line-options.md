@@ -1,12 +1,8 @@
 ```man
 USAGE:
-      onefetch [OPTIONS] [--] [input]
+      onefetch [FLAGS] [OPTIONS] [--] [input]
 
-OPTIONS:
--o, --output <output>
-
-      Outputs Onefetch in a specific format (json, yaml).
-
+FLAGS:
 -l, --languages
 
       Prints out supported languages.
@@ -14,6 +10,43 @@ OPTIONS:
 -p, --package-managers
 
       Prints out supported package managers.
+
+--no-bold
+
+      Turns off bold formatting.
+
+--no-palette
+
+      Hides the color palette.
+
+--no-merges
+
+      Ignores merge commits.
+
+-z, --isotime
+
+      Use ISO 8601 formatted timestamps.
+
+-E, --email
+
+      show the email address of each author.
+
+--hidden
+
+      Count hidden files and directories.
+
+-h, --help
+
+      Prints help information
+
+-V, --version
+
+      Prints version information
+
+OPTIONS:
+-o, --output <FORMAT>
+
+      Outputs Onefetch in a specific format (json, yaml).
 
 --show-logo <WHEN>
 
@@ -55,25 +88,9 @@ OPTIONS:
 
       '--text-colors 9 10 11 12 13 14'
 
---no-bold
-
-      Turns off bold formatting.
-
---no-palette
-
-      Hides the color palette.
-
---no-merges
-
-      Ignores merge commits.
-
 --no-bots <REGEX>
 
       Exclude [bot] commits. Use <REGEX> to override the default pattern.
-
--z, --isotime
-
-      Use ISO 8601 formatted timestamps.
 
 -d, --disable-fields <FIELD>...
 
@@ -83,21 +100,13 @@ OPTIONS:
 
       NUM of authors to be shown. [default: 3]
 
--E, --show-email
-
-      show the email address of each author.
-
 -e, --exclude <EXCLUDE>...
 
       Ignore all files & directories matching EXCLUDE.
 
--h, --help
+-T, --type <TYPE>...
 
-      Prints help information
-
--V, --version
-
-      Prints version information
+      Filters output by language type (*programming*, *markup*, prose, data).
 
 ARGS:
       <input>
