@@ -5,11 +5,13 @@ If your language of choice isn't listed here, you can open an issue or contribut
 $ onefetch -l
 Ada
 Assembly
+AutoHotKey
 BASH
 C
 Clojure
 CMake
 CoffeeScript
+Coq
 C++
 Crystal
 C#
@@ -24,7 +26,7 @@ Emojicode
 Erlang
 Fish
 Forth
-Fortran Modern
+FORTRAN Modern
 FORTRAN Legacy
 F#
 GDScript
@@ -39,12 +41,15 @@ HTML
 Idris
 Java
 JavaScript
+JSON
+Jsonnet
 JSX
 Julia
 Jupyter Notebooks
 Kotlin
 Lisp
 Lua
+LLVM
 Markdown
 Nim
 Nix
@@ -56,6 +61,7 @@ PHP
 PowerShell
 Processing
 Prolog
+Protocol Buffers
 PureScript
 Python
 QML
@@ -64,20 +70,26 @@ Racket
 Rakudo
 Ruby
 Rust
+Sass
 Scala
 Scheme
 Shell
+Solidity
+SQL
 Svelte
 Swift
 TCL
 TeX
+TOML
 TSX
 TypeScript
 Vala
 Vim script
 Vue
+WebAssembly
 XAML
 XML
+YAML
 Zig
 Zsh
 ```
