@@ -11,6 +11,7 @@ This wiki page will guide you through getting onefetch working on your system.
 * [OS/Distro Packages](#osdistro-packages)
     * [Alpine Linux](#alpine-linux)
     * [Arch](#arch)
+    * [Fedora](#fedora)
     * [FreeBSD](#freebsd)
     * [Funtoo](#funtoo)
     * [macOS](#macos)
@@ -83,7 +84,7 @@ Onefetch is available in the official repos.
 
 Install it from the COPR
 
-```bash
+```
 sudo dnf copr enable varlad/onefetch
 sudo dnf install onefetch
 ```
