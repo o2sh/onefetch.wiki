@@ -79,6 +79,15 @@ Onefetch is available in the official repos.
 - Install the package
     - `pacman -S onefetch`
 
+## Fedora
+
+Install it from the COPR
+
+```bash
+sudo dnf copr enable varlad/onefetch
+sudo dnf install onefetch
+```
+
 ## FreeBSD
 
 Install it from the official repositories
