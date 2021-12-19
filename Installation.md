@@ -60,7 +60,6 @@ The stable version will be installed for you automatically.
 git clone https://github.com/o2sh/onefetch
 cd onefetch
 make install
-
 ```
 
 # OS/Distro Packages
@@ -113,7 +112,7 @@ brew install onefetch
 
 To update, run
 
-```bash
+```
 brew upgrade onefetch
 ```
 
