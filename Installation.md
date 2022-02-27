@@ -56,7 +56,7 @@ The stable version will be installed for you automatically.
 
 ## Build from source
 
-First, install rustup to get the rust compiler installed on your system (using the recommended curl https://sh.rustup.rs -sSf | sh -s installation method) and then
+First, install `rustup` to get the `rust` compiler installed on your system (using the recommended `curl https://sh.rustup.rs -sSf | sh -s` installation method) and then
 
 ```
 git clone https://github.com/o2sh/onefetch
