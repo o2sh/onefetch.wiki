@@ -19,6 +19,24 @@ By @spenserblack
 # Runs `onefetch -a Assembly`, `onefetch -a C`, etc.
 onefetch -l | while read line; do echo "$line"; onefetch -a $line; done;
 ```
+By @Quazar_omega (reddit)
+
+A little function to put in .bashrc I came up with to run this whenever you cd into a repo, making sure that it's different from the last one you were in:
+```sh
+LAST_REPO=""
+
+cd() {
+	builtin cd "$@"
+	git rev-parse 2>/dev/null
+
+	if [ $? -eq 0 ]; then
+		if [ "$LAST_REPO" != $(basename $(git rev-parse --show-toplevel)) ]; then
+			onefetch
+			LAST_REPO=$(basename $(git rev-parse --show-toplevel))
+		fi
+	fi
+}
+```
 
 By @mbrehin
 ```sh
