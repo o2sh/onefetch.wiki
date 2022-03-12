@@ -19,7 +19,7 @@ By @spenserblack
 # Runs `onefetch -a Assembly`, `onefetch -a C`, etc.
 onefetch -l | while read line; do echo "$line"; onefetch -a $line; done;
 ```
-By @Quazar_omega (reddit)
+By @Quazar_omega
 
 A little function to put in .bashrc I came up with to run this whenever you cd into a repo, making sure that it's different from the last one you were in:
 ```sh
