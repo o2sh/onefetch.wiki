@@ -8,6 +8,7 @@ Assembly
 AutoHotKey
 BASH
 C
+Ceylon
 Clojure
 CMake
 CoffeeScript
@@ -68,6 +69,7 @@ QML
 R
 Racket
 Rakudo
+Ren'Py
 Ruby
 Rust
 Sass
@@ -84,9 +86,11 @@ TOML
 TSX
 TypeScript
 Vala
+VHDL
 Vim script
 Vue
 WebAssembly
+Wolfram
 XAML
 XML
 YAML
