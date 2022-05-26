@@ -22,7 +22,10 @@ This wiki page will guide you through getting onefetch working on your system.
     * [openSUSE](#openSUSE-Leap-or-Tumbleweed)
     * [Ubuntu](#ubuntu-ppa)
     * [Void Linux](#void-linux)
-    * [Windows](#windows-scoop)
+    * [Windows](#windows)
+        * [Winget](#Winget)
+        * [Chocolatey](#chocolatey)
+        * [Scoop](#scoop)
 
 # Universal
 
@@ -173,11 +176,15 @@ Install it from the official repositories
 
 ## Windows
 
+### Winget
+
 You can install onefetch using [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/)
 
 ```
 winget install onefetch
 ```
+
+### Scoop
 
 onefetch is also available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so
 
@@ -185,6 +192,8 @@ onefetch is also available from the "Extras" bucket and once you have installed 
 scoop bucket add extras
 scoop install onefetch
 ```
+
+### Chocolatey
 
 Yet another option would be to use [Chocolatey](https://chocolatey.org/install)
 
