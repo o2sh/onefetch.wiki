@@ -171,16 +171,20 @@ Install it from the official repositories
 - `sudo xbps-install -S onefetch`
 
 
-## Windows (Scoop)
+## Windows
 
-Onefetch is available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so:
+You can install onefetch using [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/):
+
+`winget install onefetch`
+
+Onefetch is also available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so:
 
 ```
 scoop bucket add extras
 scoop install onefetch
 ```
 
-You can also install it using [Chocolatey](https://chocolatey.org/install)
+Yet another option would be to use [Chocolatey](https://chocolatey.org/install):
 
 ```
 choco install onefetch
