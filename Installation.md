@@ -175,7 +175,9 @@ Install it from the official repositories
 
 You can install onefetch using [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/):
 
-`winget install onefetch`
+```
+winget install onefetch
+```
 
 Onefetch is also available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so:
 
