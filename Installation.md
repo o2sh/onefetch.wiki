@@ -195,7 +195,7 @@ scoop install onefetch
 
 ### Chocolatey
 
-If you prefer to use [Chocolatey](https://chocolatey.org/) to manage software, it can be installed like so:
+If you prefer to use [Chocolatey](https://chocolatey.org/) to manage software, it can be installed like so
 
 ```
 choco install onefetch
