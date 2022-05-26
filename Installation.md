@@ -24,8 +24,8 @@ This wiki page will guide you through getting onefetch working on your system.
     * [Void Linux](#void-linux)
     * [Windows](#windows)
         * [Winget](#Winget)
-        * [Chocolatey](#chocolatey)
         * [Scoop](#scoop)
+        * [Chocolatey](#chocolatey)
 
 # Universal
 
@@ -186,7 +186,7 @@ winget install onefetch
 
 ### Scoop
 
-onefetch is also available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so
+For [Scoop](https://scoop.sh/) users, onefetch is available from the "Extras" bucket
 
 ```
 scoop bucket add extras
@@ -195,7 +195,7 @@ scoop install onefetch
 
 ### Chocolatey
 
-If you prefer to use [Chocolatey](https://chocolatey.org/) to manage software, onefetch is available from the Community Repository. It can be installed like so:
+If you prefer to use [Chocolatey](https://chocolatey.org/) to manage software, It can be installed like so:
 
 ```
 choco install onefetch
