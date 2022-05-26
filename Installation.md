@@ -173,20 +173,20 @@ Install it from the official repositories
 
 ## Windows
 
-You can install onefetch using [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/):
+You can install onefetch using [winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/)
 
 ```
 winget install onefetch
 ```
 
-Onefetch is also available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so:
+onefetch is also available from the "Extras" bucket and once you have installed [Scoop](https://scoop.sh/). Onefetch can be installed like so
 
 ```
 scoop bucket add extras
 scoop install onefetch
 ```
 
-Yet another option would be to use [Chocolatey](https://chocolatey.org/install):
+Yet another option would be to use [Chocolatey](https://chocolatey.org/install)
 
 ```
 choco install onefetch
