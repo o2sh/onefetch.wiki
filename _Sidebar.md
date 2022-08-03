@@ -2,7 +2,6 @@
 - **General**
     - [Installation](https://github.com/o2sh/onefetch/wiki/installation)
     - [Getting Started](https://github.com/o2sh/onefetch/wiki/getting-started)
-    - [Language Support](https://github.com/o2sh/onefetch/wiki/language-Support)
 - **Options**
     - [Command-line options](https://github.com/o2sh/onefetch/wiki/command-line-options)
 - **Images**
