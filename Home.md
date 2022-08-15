@@ -1,4 +1,4 @@
-Welcome to the onefetch's wiki
+Welcome to the onefetch's wiki!
 - **[Home](https://github.com/o2sh/onefetch/wiki)**
 - **General**
     - [Installation](https://github.com/o2sh/onefetch/wiki/installation)
