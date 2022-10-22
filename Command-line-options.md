@@ -1,115 +1,122 @@
 ```man
-USAGE:
-      onefetch [FLAGS] [OPTIONS] [--] [input]
+Usage: onefetch [OPTIONS] [INPUT]
 
-FLAGS:
--l, --languages
+Arguments:
+  [INPUT]
+          Run as if onefetch was started in <input> instead of the current working directory
 
-      Prints out supported languages.
+Options:
+      --ascii-input <STRING>
+          Takes a non-empty STRING as input to replace the ASCII logo
 
--p, --package-managers
+          It is possible to pass a generated STRING by command substitution
 
-      Prints out supported package managers.
+          For example:
 
---no-bold
+          '--ascii-input "$(fortune | cowsay -W 25)'
 
-      Turns off bold formatting.
+  -a, --ascii-language <LANGUAGE>
+          Which LANGUAGE's ascii art to print
 
---no-palette
+  -c, --ascii-colors <X>...
+          Colors (X X X...) to print the ascii art
 
-      Hides the color palette.
+  -d, --disabled-fields <FIELD>...
+          Allows you to disable FIELD(s) from appearing in the output
 
---no-merges
+  -i, --image <IMAGE>
+          Path to the IMAGE file
 
-      Ignores merge commits.
+      --image-protocol <IMAGE_PROTOCOL>
+          Which image protocol to use
 
--z, --isotime
+          [possible values: kitty, sixel, iterm]
 
-      Use ISO 8601 formatted timestamps.
+      --color-resolution <VALUE>
+          VALUE of color resolution to use with SIXEL backend
 
--E, --email
+          [default: 16]
+          [possible values: 16, 32, 64, 128, 256]
 
-      show the email address of each author.
+      --no-bold
+          Turns off bold formatting
 
---hidden
+      --no-merges
+          Ignores merge commits
 
-      Count hidden files and directories.
+      --no-color-palette
+          Hides the color palette
 
--h, --help
+  -n, --number-of-authors <NUM>
+          NUM of authors to be shown
 
-      Prints help information
+          [default: 3]
 
--V, --version
+  -e, --exclude <EXCLUDE>...
+          gnore all files & directories matching EXCLUDE
 
-      Prints version information
+      --no-bots [<REGEX>]
+          Exclude [bot] commits. Use <REGEX> to override the default pattern
 
-OPTIONS:
--o, --output <FORMAT>
+  -l, --languages
+          Prints out supported languages
 
-      Outputs Onefetch in a specific format (json, yaml).
+  -p, --package-managers
+          Prints out supported package managers
 
---show-logo <WHEN>
+  -o, --output <FORMAT>
+          Outputs Onefetch in a specific format
 
-      Specify when to show the logo (auto, never, *always*).  If set to auto: the logo will be hidden if the terminal's width < 95.
+          [possible values: json, yaml]
 
--i, --image <IMAGE>
+      --true-color <WHEN>
+          Specify when to use true color
 
-      Path to the IMAGE file.
+          If set to auto: true color will be enabled if supported by the terminal
 
---image-backend <BACKEND>
+          [default: auto]
+          [possible values: auto, never, always]
 
-      Which image BACKEND to use.
+      --show-logo <WHEN>
+          Specify when to show the logo
 
---color-resolution <VALUE>
+          If set to auto: the logo will be hidden if the terminal's width < 95
 
-      VALUE of color resolution to use with SIXEL backend.
+          [default: always]
+          [possible values: auto, never, always]
 
--a, --ascii-language <LANGUAGE>
+  -t, --text-colors <X>...
+          Changes the text colors (X X X...)
 
-      Which LANGUAGE's ascii art to print.
+          Goes in order of title, ~, underline, subtitle, colon, and info
 
---ascii-input <STRING>
+          For example:
 
-      Takes a non-empty STRING as input to replace the ASCII logo. It is possible to pass a generated STRING by command substitution.  For example:
+          '--text-colors 9 10 11 12 13 14'
 
-      '--ascii-input "$(fortune | cowsay -W 25)"'
+  -z, --iso-time
+          Use ISO 8601 formatted timestamps
 
---true-color <WHEN>
+  -E, --email
+          Show the email address of each author
 
-      Specify when to use true color (*auto*, never, always).  If set to auto: true color will be enabled if supported by the terminal.
+      --include-hidden
+          Count hidden files and directories
 
--c, --ascii-colors <X>...
+  -T, --type <TYPE>...
+          Filters output by language type
 
-      Colors (X X X...) to print the ascii art.
+          [default: programming markup]
+          [possible values: programming, markup, prose, data]
 
--t, --text-colors <X>...
+      --generate <SHELL>
+          If provided, outputs the completion file for given SHELL
 
-      Changes the text colors (X X X...). Goes in order of title, ~, underline, subtitle, colon, and info.  For example:
+          [possible values: bash, elvish, fish, powershell, zsh]
 
-      '--text-colors 9 10 11 12 13 14'
+  -h, --help
+          Print help information (use `-h` for a summary)
 
---no-bots <REGEX>
-
-      Exclude [bot] commits. Use <REGEX> to override the default pattern.
-
--d, --disable-fields <FIELD>...
-
-      Allows you to disable FIELD(s) from appearing in the output.
-
--A, --authors-number <NUM>
-
-      NUM of authors to be shown. [default: 3]
-
--e, --exclude <EXCLUDE>...
-
-      Ignore all files & directories matching EXCLUDE.
-
--T, --type <TYPE>...
-
-      Filters output by language type (*programming*, *markup*, prose, data).
-
-ARGS:
-      <input>
-
-      Run as if onefetch was started in <input> instead of the current working directory.
+  -V, --version
+          Print version information
 ```
