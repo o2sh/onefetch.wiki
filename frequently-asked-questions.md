@@ -1,4 +1,4 @@
-### How to avoid duplicate entries in the Authors section?
+### How to avoid duplicate entries in the `Authors` section?
 
 You will need to create a file named .mailmap in the root directory of your project.
 Learn more about [mailmap](https://git-scm.com/docs/gitmailmap)
