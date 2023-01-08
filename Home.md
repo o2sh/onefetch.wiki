@@ -2,9 +2,9 @@ Welcome to the onefetch's wiki!
 - **[Home](https://github.com/o2sh/onefetch/wiki)**
 - **General**
     - [Installation](https://github.com/o2sh/onefetch/wiki/installation)
-    - [Getting Started](https://github.com/o2sh/onefetch/wiki/getting-started)
-    - [Frequently Asked Questions](https://github.com/o2sh/onefetch/wiki/frequently-asked-questions)
-    - [Language Support](https://github.com/o2sh/onefetch/wiki/language-Support)
+    - [Getting started](https://github.com/o2sh/onefetch/wiki/getting-started)
+    - [Frequently asked questions](https://github.com/o2sh/onefetch/wiki/frequently-asked-questions)
+    - [Language support](https://github.com/o2sh/onefetch/wiki/language-Support)
 - **Options**
     - [Command-line options](https://github.com/o2sh/onefetch/wiki/command-line-options)
 - **Images**
