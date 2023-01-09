@@ -17,7 +17,7 @@ Onefetch is installed, then what?
 By @spenserblack
 ```sh
 # Runs `onefetch -a Assembly`, `onefetch -a C`, etc.
-onefetch -l | while read line; do echo "$line"; onefetch -a $line; done;
+onefetch -l | tr "[:upper:] " "[:lower:]-" | while read line; do echo "$line"; onefetch -a $line; done;
 ```
 By @Quazar_omega
 
